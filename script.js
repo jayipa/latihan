@@ -56,22 +56,9 @@
    ══════════════════════════════════════════════════════════════════ */
 
 const teamMembers = [
+  
   {
-    name: "Raka Pratama",
-    role: "Team Lead & Backend",
-    bio: "Mengatur arah proyek dan memastikan API tidak pernah tidur. Suka kopi hitam tanpa gula.",
-    skills: ["Node.js", "PostgreSQL", "System Design"],
-    photo: "foto/raka.svg", // ← isi "foto/raka.jpg" kalau sudah ada foto
-    emoji: "🚀",
-    color: "violet",
-    socials: {
-      github: "https://github.com",
-      linkedin: "https://linkedin.com",
-      email: "raka@nexus.dev",
-    },
-  },
-  {
-    name: "Salsabila Putri",
+    name: "Dzaifa Zahra Humairooh",
     role: "UI/UX Designer",
     bio: "Orang yang paling sering bilang 'spacing-nya kurang 2 piksel'. Obsesif soal detail.",
     skills: ["Figma", "Design System", "Prototyping"],
@@ -84,46 +71,20 @@ const teamMembers = [
     },
   },
   {
-    name: "Bagas Wirawan",
-    role: "Frontend Developer",
-    bio: "Menulis CSS sampai jam 3 pagi demi animasi yang halus. Percaya bahwa detail kecil itu penting.",
-    skills: ["JavaScript", "CSS", "Animation"],
-    photo: "foto/bagas.svg",
-    emoji: "⚡",
-    color: "cyan",
-    socials: {
-      github: "https://github.com",
-      email: "bagas@nexus.dev",
-    },
-  },
-  {
-    name: "Nadia Kusuma",
+    name: "Intan Septia Aulia",
     role: "Data & Analytics",
     bio: "Mengubah angka jadi cerita. Kalau ada grafik aneh di dashboard, kemungkinan besar dia yang bikin.",
     skills: ["Python", "SQL", "Data Viz"],
     photo: "foto/nadia.svg",
     emoji: "📊",
-    color: "teal",
+    color: "blue",
     socials: {
       github: "https://github.com",
       linkedin: "https://linkedin.com",
     },
   },
   {
-    name: "Fajar Ramadhan",
-    role: "DevOps Engineer",
-    bio: "Penjaga server dan pipeline deploy. Kalau build hijau, berarti dia sedang senang.",
-    skills: ["Docker", "CI/CD", "Linux"],
-    photo: "foto/fajar.svg",
-    emoji: "🛠",
-    color: "purple",
-    socials: {
-      github: "https://github.com",
-      email: "fajar@nexus.dev",
-    },
-  },
-  {
-    name: "Intan Maharani",
+    name: "Keyla Oktaviyanto Ramadhani",
     role: "Content & Docs",
     bio: "Menulis dokumentasi yang benar-benar dibaca orang. Juga yang merapikan README proyek ini.",
     skills: ["Technical Writing", "Markdown", "Git"],
@@ -173,7 +134,7 @@ const projects = [
     color: "violet",
     status: "Selesai",
     duration: "8 minggu",
-    role: "Raka Pratama, Bagas Wirawan",
+    role: "Dzaifa Zahra Humairooh",
     problem:
       "Prodi masih memakai spreadsheet terpisah untuk jadwal, KRS, dan nilai. Data sering bentrok dan mahasiswa harus datang ke kantor hanya untuk menanyakan status KRS.",
     solution:
@@ -196,7 +157,7 @@ const projects = [
     color: "teal",
     status: "Selesai",
     duration: "5 minggu",
-    role: "Nadia Kusuma",
+    role: "Intan Septia Aulia",
     problem:
       "Pemilik kedai mencatat penjualan di buku tulis. Sulit mengetahui produk mana yang paling untung dan kapan jam ramai terjadi.",
     solution:
@@ -210,51 +171,6 @@ const projects = [
     link: "https://github.com",
   },
   {
-    title: "Aplikasi Kasir Kedai Kopi",
-    desc: "Point of Sale ringan yang berjalan offline, lengkap dengan manajemen stok bahan baku.",
-    cat: "Web App",
-    year: 2024,
-    stack: ["JavaScript", "IndexedDB", "CSS"],
-    emoji: "☕",
-    color: "cyan",
-    status: "Selesai",
-    duration: "7 minggu",
-    role: "Bagas Wirawan, Raka Pratama",
-    problem:
-      "Kedai sering kehilangan transaksi saat internet mati. Aplikasi kasir berbasis cloud yang ada berhenti total tanpa koneksi.",
-    solution:
-      "Aplikasi web yang menyimpan semua transaksi di IndexedDB secara lokal. Begitu koneksi kembali, data disinkronkan ke server tanpa duplikasi.",
-    features: [
-      "Berjalan penuh tanpa koneksi internet",
-      "Sinkronisasi otomatis saat online kembali",
-      "Manajemen stok bahan baku dengan peringatan batas minimum",
-      "Cetak struk ke printer thermal",
-    ],
-  },
-  {
-    title: "Portfolio Generator Otomatis",
-    desc: "Alat yang mengubah file JSON sederhana menjadi website portfolio siap deploy.",
-    cat: "Tools",
-    year: 2025,
-    stack: ["Node.js", "Handlebars"],
-    emoji: "🧩",
-    color: "purple",
-    status: "Berjalan",
-    duration: "3 minggu",
-    role: "Fajar Ramadhan",
-    problem:
-      "Anggota tim baru harus menulis HTML dari nol hanya untuk punya halaman portfolio. Prosesnya berulang dan memakan waktu.",
-    solution:
-      "Satu file JSON berisi data diri, satu perintah terminal, dan website portfolio langsung jadi. Template bisa diganti tanpa menyentuh kode.",
-    features: [
-      "Cukup isi satu file JSON",
-      "Tiga pilihan template bawaan",
-      "Build statis siap unggah ke GitHub Pages",
-      "Validasi otomatis bila ada field yang kosong",
-    ],
-    link: "https://github.com",
-  },
-  {
     title: "Bot Pengingat Tugas Kuliah",
     desc: "Bot yang mengirim notifikasi deadline tugas ke grup kelas secara otomatis setiap pagi.",
     cat: "Bot",
@@ -264,7 +180,7 @@ const projects = [
     color: "green",
     status: "Selesai",
     duration: "2 minggu",
-    role: "Intan Maharani",
+    role: "Keyla Oktaviyanto Ramadhani",
     problem:
       "Deadline tugas sering terlewat karena informasi tersebar di banyak grup chat dan pengumuman lisan.",
     solution:
@@ -276,28 +192,6 @@ const projects = [
       "Rekap mingguan setiap Jumat",
     ],
   },
-  {
-    title: "Desain Ulang Situs Kampus",
-    desc: "Studi kasus redesign antarmuka situs fakultas dengan pendekatan mobile-first.",
-    cat: "Design",
-    year: 2024,
-    stack: ["Figma", "Design System"],
-    emoji: "🎨",
-    color: "pink",
-    status: "Arsip",
-    duration: "4 minggu",
-    role: "Salsabila Putri",
-    problem:
-      "Situs fakultas sulit dipakai di ponsel — 78% pengunjung justru datang dari ponsel. Informasi penting terkubur di menu bertingkat.",
-    solution:
-      "Riset pengguna singkat, lalu redesign dengan pendekatan mobile-first. Navigasi disederhanakan dari 5 level menjadi 2 level.",
-    features: [
-      "Riset pengguna dengan 24 responden mahasiswa",
-      "Design system dengan 32 komponen",
-      "Prototipe interaktif untuk uji kegunaan",
-      "Panduan aksesibilitas kontras warna WCAG AA",
-    ],
-  },
 ];
 
 
@@ -307,11 +201,8 @@ const projects = [
    ══════════════════════════════════════════════════════════════════ */
 const colorMap = {
   violet: "linear-gradient(135deg, #6d28d9, #1800ad)",
-  cyan:   "linear-gradient(135deg, #22d3ee, #0e7490)",
-  purple: "linear-gradient(135deg, #a855f7, #6d28d9)",
   teal:   "linear-gradient(135deg, #2dd4bf, #0f766e)",
   green:  "linear-gradient(135deg, #4ade80, #15803d)",
-  pink:   "linear-gradient(135deg, #f472b6, #9d174d)",
 };
 
 /** Ambil gradient sesuai nama warna; fallback ke violet. */
