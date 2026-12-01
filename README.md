@@ -59,9 +59,8 @@ satu per satu selama workshop.
 
 ### Data dummy yang sudah terisi
 
-**Anggota tim** — Raka Pratama (Team Lead & Backend), Salsabila Putri (UI/UX
-Designer), Bagas Wirawan (Frontend), Nadia Kusuma (Data & Analytics), Fajar
-Ramadhan (DevOps), Intan Maharani (Content & Docs). Masing-masing punya foto,
+**Anggota tim** — Dzaifa Zahra Humairooh (UI/UX
+Designer), Intan Septia Aulia (Data & Analytics), Keyla Oktaviyanto Ramadhani (Content & Docs). Masing-masing punya foto,
 bio, 3 keahlian, dan tautan sosial.
 
 **Proyek** — Sistem Informasi Akademik, Dashboard Analitik Penjualan, Aplikasi

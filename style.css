@@ -2057,3 +2057,120 @@ body.is-theme-switching *::after {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+/* =========================================
+   TEMA PASTEL PINK — NEXUS
+   Tempel di bagian paling bawah style.css
+   ========================================= */
+
+:root,
+[data-theme="light"] {
+  --bg: #fff7fb;
+  --bg-soft: #ffedf5;
+
+  --surface: rgba(190, 90, 135, 0.045);
+  --surface-hover: rgba(190, 90, 135, 0.075);
+  --surface-soft: rgba(190, 90, 135, 0.035);
+  --surface-mid: rgba(190, 90, 135, 0.055);
+  --surface-strong: rgba(190, 90, 135, 0.07);
+  --surface-stronger: rgba(190, 90, 135, 0.09);
+  --surface-max: rgba(190, 90, 135, 0.11);
+  --surface-10: rgba(190, 90, 135, 0.14);
+
+  --edge: rgba(190, 90, 135, 0.16);
+  --edge-strong: rgba(190, 90, 135, 0.22);
+  --shine: rgba(255, 255, 255, 0.75);
+  --grid-line: rgba(190, 90, 135, 0.055);
+
+  --nav-bg: rgba(255, 247, 251, 0.88);
+  --panel-bg: rgba(255, 255, 255, 0.98);
+  --backdrop: rgba(75, 35, 55, 0.42);
+  --chip-bg: rgba(255, 255, 255, 0.94);
+  --section-alt-bg: rgba(247, 190, 213, 0.16);
+
+  --input-bg: rgba(255, 255, 255, 0.92);
+  --input-bg-focus: #ffffff;
+  --code-tint: rgba(236, 150, 190, 0.16);
+  --code-bg: rgba(255, 255, 255, 0.96);
+
+  --shadow: rgba(125, 65, 90, 0.16);
+  --shadow-sm: rgba(125, 65, 90, 0.11);
+
+  --violet: #b94f80;
+  --violet-light: #d66f9c;
+  --purple: #e78bb4;
+  --cyan: #c45d91;
+  --teal: #bd7198;
+  --green: #4f9b70;
+
+  --accent-text: #a83f70;
+  --accent-cyan: #a83f70;
+
+  --text: #442b38;
+  --text-muted: #765b69;
+  --text-dim: #8b7180;
+
+  --border: rgba(174, 91, 128, 0.15);
+  --border-hover: rgba(190, 82, 132, 0.48);
+
+  --grad-main: linear-gradient(
+    100deg,
+    #d982aa 0%,
+    #efabc9 52%,
+    #c77ba4 100%
+  );
+
+  --grad-soft: linear-gradient(
+    135deg,
+    rgba(239, 171, 201, 0.24),
+    rgba(215, 143, 179, 0.12)
+  );
+
+  --error-text: #b83250;
+  --ok-text: #397c59;
+  --status-done: #397c59;
+  --status-ongoing: #a83f70;
+  --status-archive: #765b69;
+
+  --code-text: #594451;
+  --code-key: #b34e80;
+  --code-var: #a83f70;
+  --code-prop: #9b5a83;
+  --code-str: #397c59;
+  --code-fn: #a56a38;
+  --code-com: #9b8490;
+
+  --glow-violet: rgba(236, 150, 190, 0.55);
+  --glow-cyan: rgba(247, 190, 213, 0.48);
+  --glow-opacity: 0.48;
+
+  color-scheme: light;
+}
+
+/* Warna tambahan */
+body {
+  background-color: #fff7fb;
+  color: #442b38;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: rgba(205, 112, 158, 0.35);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: rgba(205, 112, 158, 0.6);
+}
+
+::selection {
+  background: #f3c3d8;
+  color: #442b38;
+}
+
+button:hover,
+a:hover {
+  color: #b94f80;
+}
+
+:focus-visible {
+  outline-color: #c45d91;
+}
